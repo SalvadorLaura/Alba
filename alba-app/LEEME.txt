@@ -1,0 +1,12 @@
+ALBA, app instalable en el móvil
+
+1. Sube esta carpeta (sin comprimir) a cualquier alojamiento web gratuito que sirva páginas estáticas por https, por ejemplo GitHub Pages o Netlify. Tiene que quedar en una dirección tuya, tipo https://algo.netlify.app/
+2. Abre esa dirección en el móvil.
+   iPhone: en Safari, botón Compartir, Añadir a pantalla de inicio.
+   Android: en Chrome, menú de tres puntos, Instalar aplicación.
+3. Abre siempre Alba desde el icono nuevo. Los datos se guardan en ese icono. Si la abres desde el navegador, verás una copia vacía.
+
+Si ya has registrado días en la versión de Claude, en Ajustes > Copia de seguridad copia el texto y pégalo en la nueva en Recuperar copia.
+
+La app no suena. Sigue haciendo falta una alarma de verdad.
+Funciona sin conexión después de la primera carga.
